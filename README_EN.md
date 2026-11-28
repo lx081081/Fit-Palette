@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This repository has been archived and superseded by [FIT Elite Color Manager (`FIT-Elite-ColorManager`)](https://github.com/lx081081/FIT-Elite-ColorManager).**
+> Built exclusively for the KONKR Pocket FIT Elite (Fit 8E), the new successor adds a built-in 6500K D65 QDCM hardware calibration manager, a 3-pane live preview studio (landscape, racing, test chart, true 10-bit HDR10, and album import), live hardware contrast, and 2×2 hardware color mode cards. All Fit 8E users are recommended to migrate to the new repository.
+
 **This project was built by Gemini4 Neon.**
 
 # Fit Palette (Fit 调色盘)

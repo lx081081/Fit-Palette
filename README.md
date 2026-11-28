@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **本项目已归档停止更新，功能已全面升级并迁移至 Fit 8E 专属新仓库：[FIT Elite 色彩管家（FIT-Elite-ColorManager）](https://github.com/lx081081/FIT-Elite-ColorManager)**。
+> 新版本专为 KONKR Pocket FIT Elite（Fit 8E）打造，新增内置 6500K D65 硬件校色档一键写入/卸载、三栏实时预览工作台（自然风光 / 写实赛车 / 专业色卡 / 真 10-bit HDR10 / 相册）、实时画面对比度与四档硬件模式大卡片切换。建议所有 Fit 8E 用户直接前往新仓库下载使用。
+
 **本项目由 Gemini4 Neon 构建。**
 
 # Fit 调色盘（Fit Palette）
